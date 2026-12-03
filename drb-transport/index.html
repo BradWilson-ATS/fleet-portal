@@ -962,10 +962,10 @@ var CUSTOMER_CONFIG = {"slug": "drb-transport", "display_name": "DRB Transport",
 // ── Deleted vehicles – acct|unit keys, from deleted_vehicles.json via fetch_deleted() ──
 var DELETED_VEHICLES = [];
 
-// ── Account data (refreshed 2026-12-02 from MaddenCo ODBC) ──
+// ── Account data (refreshed 2026-12-03 from MaddenCo ODBC) ──
 // inv = all-time closed  |  rgInv = rolling 24-month window
 var ACCOUNTS = [
-  { num:'ALL', label:'All Accounts', units:141, wo:0, po:0, inv:'771', spend:'$872,672', monthSpend:'$0', rgInv:4642, pmO:2, pmD:0, pmC:0, dotO:1, dotD:0, dotC:0, alert:'Action needed: 2 vehicles overdue for PM service; 1 vehicle overdue for DOT inspection.' },
+  { num:'ALL', label:'All Accounts', units:141, wo:0, po:0, inv:'772', spend:'$872,696', monthSpend:'$0', rgInv:4647, pmO:2, pmD:0, pmC:0, dotO:1, dotD:0, dotC:0, alert:'Action needed: 2 vehicles overdue for PM service; 1 vehicle overdue for DOT inspection.' },
   { num:'7083643', label:'National Account', units:0, wo:0, po:0, inv:'216', spend:'$5,496', monthSpend:'$0', rgInv:4, pmO:0, pmD:0, pmC:0, dotO:0, dotD:0, dotC:0, alert:null },
   { num:'1237', label:'Cass City', units:49, wo:0, po:0, inv:'887', spend:'$41,410', monthSpend:'$0', rgInv:44, pmO:0, pmD:0, pmC:0, dotO:0, dotD:0, dotC:0, alert:null },
   { num:'1238', label:'Fowler', units:44, wo:0, po:0, inv:'525', spend:'$21,815', monthSpend:'$0', rgInv:26, pmO:0, pmD:0, pmC:0, dotO:0, dotD:0, dotC:0, alert:null },
@@ -1240,7 +1240,7 @@ var UNIT_SPEND_DATA = [
   { unit:'281', make:'WESTERN STAR', model:'CONVENTIONAL 4900SA', acct:'1239', spend:10233.33, inv:12, last:'Sep 21, 2026' },
   { unit:'200', make:'KENWORTH', model:'CONSTRUCT T800', acct:'1239', spend:10207.76, inv:6, last:'Oct 14, 2026' },
   { unit:'201', make:'KENWORTH', model:'CONSTRUCT T800', acct:'1239', spend:10201.56, inv:6, last:'Dec 1, 2026' },
-  { unit:'575', make:'', model:'', acct:'1239', spend:9883.82, inv:11, last:'Aug 26, 2026' },
+  { unit:'575', make:'', model:'', acct:'1239', spend:9907.82, inv:12, last:'Dec 2, 2026' },
   { unit:'1410', make:'', model:'', acct:'1239', spend:9618.15, inv:7, last:'Nov 13, 2026' },
   { unit:'727', make:'PETERBILT', model:'CONVENTIONAL 567', acct:'1238', spend:9347.54, inv:5, last:'Aug 21, 2026' },
   { unit:'184', make:'KENWORTH', model:'CONSTRUCT W900', acct:'1239', spend:9158.31, inv:10, last:'Sep 2, 2026' },
@@ -1399,7 +1399,7 @@ var UNIT_SPEND_MONTHLY = {
     '202609': [{unit:'0696',acct:'1237',spend:4580.29,inv:1},{unit:'0099',acct:'1239',spend:3435.14,inv:1},{unit:'UNIT# 064',acct:'1237',spend:2636.40,inv:1},{unit:'UNIT# 802',acct:'1237',spend:1575.20,inv:1},{unit:'363',acct:'1239',spend:1432.12,inv:1},{unit:'472',acct:'1239',spend:1432.12,inv:1},{unit:'215',acct:'1239',spend:1320.20,inv:1},{unit:'338',acct:'1238',spend:1315.96,inv:1},{unit:'281',acct:'1239',spend:1198.20,inv:2},{unit:'UNIT# 0067',acct:'1239',spend:1158.96,inv:1},{unit:'330',acct:'1239',spend:1000.48,inv:1},{unit:'99-0452',acct:'1239',spend:806.22,inv:1},{unit:'0509',acct:'1238',spend:677.98,inv:1},{unit:'128',acct:'1238',spend:657.48,inv:1},{unit:'0067',acct:'1237',spend:525.48,inv:1},{unit:'225',acct:'1237',spend:505.48,inv:1},{unit:'19-1047',acct:'1239',spend:379.50,inv:1},{unit:'835',acct:'1239',spend:299.50,inv:1},{unit:'184',acct:'1239',spend:248.16,inv:1}],
     '202610': [{unit:'CASS CITY',acct:'1237',spend:4685.76,inv:2},{unit:'202',acct:'1239',spend:3803.72,inv:1},{unit:'594',acct:'1237',spend:3532.35,inv:1},{unit:'SCHOENDORF',acct:'1239',spend:3383.16,inv:1},{unit:'200',acct:'1239',spend:3226.82,inv:1},{unit:'158',acct:'1239',spend:2844.32,inv:2},{unit:'561',acct:'1238',spend:2648.36,inv:1},{unit:'643',acct:'1239',spend:2635.40,inv:2},{unit:'1410',acct:'1239',spend:1800.62,inv:2},{unit:'881',acct:'1239',spend:1685.60,inv:1},{unit:'585',acct:'1238',spend:1563.08,inv:1},{unit:'959',acct:'1239',spend:1452.12,inv:1},{unit:'1040',acct:'1239',spend:1324.60,inv:1},{unit:'613',acct:'1239',spend:1206.60,inv:1},{unit:'792',acct:'1239',spend:1183.28,inv:1},{unit:'794',acct:'1239',spend:1183.28,inv:1},{unit:'606',acct:'1239',spend:788.22,inv:1},{unit:'128',acct:'1239',spend:505.48,inv:1},{unit:'472',acct:'1239',spend:275.00,inv:2},{unit:'246',acct:'1239',spend:64.50,inv:1},{unit:'159',acct:'1239',spend:40.50,inv:1},{unit:'114',acct:'1238',spend:34.00,inv:1}],
     '202611': [{unit:'563',acct:'1238',spend:3013.40,inv:1},{unit:'0098',acct:'1237',spend:2020.44,inv:1},{unit:'606',acct:'1239',spend:1620.98,inv:1},{unit:'855',acct:'1239',spend:1501.03,inv:2},{unit:'4882',acct:'1239',spend:1362.18,inv:1},{unit:'114',acct:'1238',spend:1300.18,inv:1},{unit:'098',acct:'1237',spend:1260.18,inv:1},{unit:'802',acct:'1237',spend:1138.20,inv:1},{unit:'660',acct:'1239',spend:1134.20,inv:1},{unit:'246',acct:'1239',spend:602.98,inv:1},{unit:'893',acct:'1239',spend:506.35,inv:1},{unit:'02-0063',acct:'1239',spend:469.20,inv:1},{unit:'215',acct:'1239',spend:384.00,inv:1},{unit:'1410',acct:'1239',spend:324.50,inv:1},{unit:'794',acct:'1239',spend:227.00,inv:1},{unit:'158',acct:'1239',spend:74.50,inv:1},{unit:'482',acct:'1239',spend:42.50,inv:1},{unit:'202',acct:'1239',spend:34.00,inv:1}],
-    '202612': [{unit:'CASS',acct:'1237',spend:3461.88,inv:1},{unit:'201',acct:'1239',spend:1660.20,inv:1},{unit:'603',acct:'1240',spend:1245.29,inv:1}],
+    '202612': [{unit:'CASS',acct:'1237',spend:3461.88,inv:1},{unit:'201',acct:'1239',spend:1660.20,inv:1},{unit:'603',acct:'1240',spend:1245.29,inv:1},{unit:'575',acct:'1239',spend:24.00,inv:1}],
   },
   '7083643': {
     '202412': [{unit:'793',acct:'7083643',spend:1314.66,inv:1},{unit:'540',acct:'7083643',spend:1102.88,inv:1}],
@@ -1494,7 +1494,7 @@ var UNIT_SPEND_MONTHLY = {
     '202609': [{unit:'0099',acct:'1239',spend:3435.14,inv:1},{unit:'363',acct:'1239',spend:1432.12,inv:1},{unit:'472',acct:'1239',spend:1432.12,inv:1},{unit:'215',acct:'1239',spend:1320.20,inv:1},{unit:'281',acct:'1239',spend:1198.20,inv:2},{unit:'UNIT# 0067',acct:'1239',spend:1158.96,inv:1},{unit:'330',acct:'1239',spend:1000.48,inv:1},{unit:'99-0452',acct:'1239',spend:806.22,inv:1},{unit:'19-1047',acct:'1239',spend:379.50,inv:1},{unit:'835',acct:'1239',spend:299.50,inv:1},{unit:'184',acct:'1239',spend:248.16,inv:1}],
     '202610': [{unit:'202',acct:'1239',spend:3803.72,inv:1},{unit:'SCHOENDORF',acct:'1239',spend:3383.16,inv:1},{unit:'200',acct:'1239',spend:3226.82,inv:1},{unit:'158',acct:'1239',spend:2844.32,inv:2},{unit:'643',acct:'1239',spend:2635.40,inv:2},{unit:'1410',acct:'1239',spend:1800.62,inv:2},{unit:'881',acct:'1239',spend:1685.60,inv:1},{unit:'959',acct:'1239',spend:1452.12,inv:1},{unit:'1040',acct:'1239',spend:1324.60,inv:1},{unit:'613',acct:'1239',spend:1206.60,inv:1},{unit:'792',acct:'1239',spend:1183.28,inv:1},{unit:'794',acct:'1239',spend:1183.28,inv:1},{unit:'606',acct:'1239',spend:788.22,inv:1},{unit:'128',acct:'1239',spend:505.48,inv:1},{unit:'472',acct:'1239',spend:275.00,inv:2},{unit:'246',acct:'1239',spend:64.50,inv:1},{unit:'159',acct:'1239',spend:40.50,inv:1}],
     '202611': [{unit:'606',acct:'1239',spend:1620.98,inv:1},{unit:'855',acct:'1239',spend:1501.03,inv:2},{unit:'4882',acct:'1239',spend:1362.18,inv:1},{unit:'660',acct:'1239',spend:1134.20,inv:1},{unit:'246',acct:'1239',spend:602.98,inv:1},{unit:'893',acct:'1239',spend:506.35,inv:1},{unit:'02-0063',acct:'1239',spend:469.20,inv:1},{unit:'215',acct:'1239',spend:384.00,inv:1},{unit:'1410',acct:'1239',spend:324.50,inv:1},{unit:'794',acct:'1239',spend:227.00,inv:1},{unit:'158',acct:'1239',spend:74.50,inv:1},{unit:'482',acct:'1239',spend:42.50,inv:1},{unit:'202',acct:'1239',spend:34.00,inv:1}],
-    '202612': [{unit:'201',acct:'1239',spend:1660.20,inv:1}],
+    '202612': [{unit:'201',acct:'1239',spend:1660.20,inv:1},{unit:'575',acct:'1239',spend:24.00,inv:1}],
   },
   '1240': {
     '202501': [{unit:'BRIAN',acct:'1240',spend:270.70,inv:1}],
@@ -1757,19 +1757,19 @@ var REPAIR_GROUPS = {
     { name:'Customer Retreads',                             color:'#C8102E', spend:195035.96, inv:279,  pct:22.35  },
     { name:'Med Truck All Position',                        color:'#3b82f6', spend:187249.63, inv:191,  pct:21.46  },
     { name:'Stock Retreads',                                color:'#b01228', spend:164329.34, inv:174,  pct:18.83  },
-    { name:'Tire Service',                                  color:'#4D4D4D', spend:85630.23,  inv:716,  pct:9.81   },
+    { name:'Tire Service',                                  color:'#4D4D4D', spend:85645.23,  inv:717,  pct:9.81   },
     { name:'Road Service/Mileage',                          color:'#d97706', spend:50906.98,  inv:259,  pct:5.83   },
     { name:'Fuel Surcharge',                                color:'#f59e0b', spend:32627.0,   inv:255,  pct:3.74   },
     { name:'Wheels/Rims',                                   color:'#374151', spend:30537.78,  inv:82,   pct:3.50   },
     { name:'Med Truck Steer',                               color:'#2d2d2d', spend:24729.88,  inv:27,   pct:2.83   },
     { name:'Med Truck Drive',                               color:'#444', spend:17416.26,  inv:9,    pct:2.00   },
-    { name:'Valve Stems',                                   color:'#64748b', spend:13202.33,  inv:646,  pct:1.51   },
+    { name:'Valve Stems',                                   color:'#64748b', spend:13208.83,  inv:647,  pct:1.51   },
     { name:'Disposal Expense',                              color:'#6b7280', spend:10791.0,   inv:258,  pct:1.24   },
     { name:'Misc Parts/Access',                             color:'#6b7280', spend:6816.53,   inv:5,    pct:0.78   },
     { name:'Driveline Parts',                               color:'#6b7280', spend:6281.84,   inv:5,    pct:0.72   },
-    { name:'Retread Repairs',                               color:'#991b1b', spend:6103.0,    inv:152,  pct:0.70   },
+    { name:'Retread Repairs',                               color:'#991b1b', spend:6103.0,    inv:153,  pct:0.70   },
     { name:'Tire Balance',                                  color:'#4b5563', spend:5937.5,    inv:70,   pct:0.68   },
-    { name:'Shop Supplies',                                 color:'#9ca3af', spend:5038.96,   inv:588,  pct:0.58   },
+    { name:'Shop Supplies',                                 color:'#9ca3af', spend:5041.46,   inv:589,  pct:0.58   },
     { name:'Lt All Terrain',                                color:'#6b7280', spend:3424.58,   inv:5,    pct:0.39   },
     { name:'Used Tires',                                    color:'#57534e', spend:2965.0,    inv:11,   pct:0.34   },
     { name:'Brake Parts',                                   color:'#6b7280', spend:2570.49,   inv:8,    pct:0.29   },
@@ -1778,7 +1778,7 @@ var REPAIR_GROUPS = {
     { name:'Pass Broadline/All Season',                     color:'#6b7280', spend:1768.86,   inv:2,    pct:0.20   },
     { name:'Misc Mech Labor',                               color:'#6b7280', spend:1705.4,    inv:15,   pct:0.20   },
     { name:'Electrical Parts',                              color:'#6b7280', spend:1366.47,   inv:4,    pct:0.16   },
-    { name:'Sales Taxes',                                   color:'#6b7280', spend:1164.85,   inv:771,  pct:0.13   },
+    { name:'Sales Taxes',                                   color:'#6b7280', spend:1164.85,   inv:772,  pct:0.13   },
     { name:'Driveline Labor',                               color:'#6b7280', spend:1081.3,    inv:5,    pct:0.12   },
     { name:'Steer/Suspension Parts',                        color:'#6b7280', spend:1039.81,   inv:6,    pct:0.12   },
     { name:'Wheels/Rims Parts',                             color:'#d1d5db', spend:965.84,    inv:7,    pct:0.11   },
@@ -1855,19 +1855,19 @@ var REPAIR_GROUPS = {
     { name:'Med Truck All Position',                        color:'#3b82f6', spend:138427.53, inv:139,  pct:26.23  },
     { name:'Customer Retreads',                             color:'#C8102E', spend:92845.72,  inv:136,  pct:17.59  },
     { name:'Stock Retreads',                                color:'#b01228', spend:82298.51,  inv:89,   pct:15.59  },
-    { name:'Tire Service',                                  color:'#4D4D4D', spend:57106.73,  inv:467,  pct:10.82  },
+    { name:'Tire Service',                                  color:'#4D4D4D', spend:57121.73,  inv:468,  pct:10.82  },
     { name:'Road Service/Mileage',                          color:'#d97706', spend:40524.73,  inv:195,  pct:7.68   },
     { name:'Fuel Surcharge',                                color:'#f59e0b', spend:24775.0,   inv:192,  pct:4.69   },
     { name:'Med Truck Steer',                               color:'#2d2d2d', spend:20680.44,  inv:23,   pct:3.92   },
     { name:'Wheels/Rims',                                   color:'#374151', spend:13292.11,  inv:42,   pct:2.52   },
     { name:'Med Truck Drive',                               color:'#444', spend:11542.96,  inv:6,    pct:2.19   },
-    { name:'Valve Stems',                                   color:'#64748b', spend:7350.56,   inv:418,  pct:1.39   },
+    { name:'Valve Stems',                                   color:'#64748b', spend:7357.06,   inv:419,  pct:1.39   },
     { name:'Disposal Expense',                              color:'#6b7280', spend:7332.0,    inv:168,  pct:1.39   },
     { name:'Misc Parts/Access',                             color:'#6b7280', spend:6375.0,    inv:2,    pct:1.21   },
     { name:'Tire Balance',                                  color:'#4b5563', spend:5417.5,    inv:64,   pct:1.03   },
-    { name:'Shop Supplies',                                 color:'#9ca3af', spend:3357.78,   inv:415,  pct:0.64   },
+    { name:'Shop Supplies',                                 color:'#9ca3af', spend:3360.28,   inv:416,  pct:0.64   },
     { name:'Used Tires',                                    color:'#57534e', spend:2375.0,    inv:8,    pct:0.45   },
-    { name:'Retread Repairs',                               color:'#991b1b', spend:2289.0,    inv:72,   pct:0.43   },
+    { name:'Retread Repairs',                               color:'#991b1b', spend:2289.0,    inv:73,   pct:0.43   },
     { name:'Lt All Terrain',                                color:'#6b7280', spend:1969.12,   inv:3,    pct:0.37   },
     { name:'Tuneup Labor',                                  color:'#6b7280', spend:1659.0,    inv:2,    pct:0.31   },
     { name:'Brake Parts',                                   color:'#6b7280', spend:1544.75,   inv:6,    pct:0.29   },
@@ -1891,7 +1891,7 @@ var REPAIR_GROUPS = {
     { name:'Pm Labor',                                      color:'#6b7280', spend:27.0,      inv:2,    pct:0.01   },
     { name:'Exhaust Parts',                                 color:'#6b7280', spend:0.0,       inv:1,    pct:0.00   },
     { name:'Finished Casings',                              color:'#6b7280', spend:0.0,       inv:1,    pct:0.00   },
-    { name:'Sales Taxes',                                   color:'#6b7280', spend:0.0,       inv:489,  pct:0.00   },
+    { name:'Sales Taxes',                                   color:'#6b7280', spend:0.0,       inv:490,  pct:0.00   },
     { name:'Non Retreadable Tires',                         color:'#6b7280', spend:0.0,       inv:1,    pct:0.00   },
     { name:'Exhaust Labor',                                 color:'#6b7280', spend:0.0,       inv:1,    pct:0.00   },
     { name:'Casing Purchase Default Class',                 color:'#6b7280', spend:-285.01,   inv:3,    pct:-0.05  },
@@ -1966,7 +1966,7 @@ var REPAIR_GROUPS_MONTHLY = {
     '202609': [{name:'Customer Retreads',spend:7274.56}, {name:'Stock Retreads',spend:5815.64}, {name:'Med Truck All Position',spend:5301.48}, {name:'Tire Service',spend:3480.00}, {name:'Road Service/Mileage',spend:965.00}, {name:'Fuel Surcharge',spend:540.00}, {name:'Valve Stems',spend:448.50}, {name:'Wheels/Rims',spend:410.69}, {name:'Disposal Expense',spend:370.00}, {name:'Tire Balance',spend:180.00}, {name:'Used Tires',spend:150.00}, {name:'Retread Repairs',spend:129.00}, {name:'Shop Supplies',spend:120.00}, {name:'Sales Taxes',spend:0.00}],
     '202610': [{name:'Med Truck All Position',spend:16742.29}, {name:'Customer Retreads',spend:9000.92}, {name:'Med Truck Steer',spend:3932.44}, {name:'Tire Service',spend:3871.50}, {name:'Stock Retreads',spend:2229.32}, {name:'Wheels/Rims',spend:1261.80}, {name:'Tire Balance',spend:720.00}, {name:'Valve Stems',spend:592.00}, {name:'Disposal Expense',spend:320.00}, {name:'Retread Repairs',spend:314.00}, {name:'Road Service/Mileage',spend:300.00}, {name:'Fuel Surcharge',spend:250.00}, {name:'Shop Supplies',spend:182.50}, {name:'Used Tires',spend:150.00}, {name:'Sales Taxes',spend:0.00}],
     '202611': [{name:'Customer Retreads',spend:5060.16}, {name:'Med Truck All Position',spend:4950.63}, {name:'Tire Service',spend:2413.50}, {name:'Road Service/Mileage',spend:1260.00}, {name:'Fuel Surcharge',spend:820.00}, {name:'Stock Retreads',spend:574.48}, {name:'Wheels/Rims',spend:548.05}, {name:'Used Tires',spend:450.00}, {name:'Valve Stems',spend:333.50}, {name:'Retread Repairs',spend:223.00}, {name:'Disposal Expense',spend:200.00}, {name:'Shop Supplies',spend:92.50}, {name:'Tire Balance',spend:90.00}, {name:'Sales Taxes',spend:0.00}],
-    '202612': [{name:'Customer Retreads',spend:2639.36}, {name:'Stock Retreads',spend:2297.92}, {name:'Tire Service',spend:618.00}, {name:'Road Service/Mileage',spend:225.00}, {name:'Fuel Surcharge',spend:165.00}, {name:'Disposal Expense',spend:130.00}, {name:'Valve Stems',spend:130.00}, {name:'Retread Repairs',spend:91.00}, {name:'Sales Taxes',spend:61.09}, {name:'Shop Supplies',spend:10.00}],
+    '202612': [{name:'Customer Retreads',spend:2639.36}, {name:'Stock Retreads',spend:2297.92}, {name:'Tire Service',spend:633.00}, {name:'Road Service/Mileage',spend:225.00}, {name:'Fuel Surcharge',spend:165.00}, {name:'Valve Stems',spend:136.50}, {name:'Disposal Expense',spend:130.00}, {name:'Retread Repairs',spend:91.00}, {name:'Sales Taxes',spend:61.09}, {name:'Shop Supplies',spend:12.50}],
   },
   '7083643': {
     '202412': [{name:'Med Truck Drive',spend:1174.66}, {name:'Med Truck Steer',spend:1002.88}, {name:'Vendor Commission/Handling',spend:240.00}, {name:'Sales Taxes',spend:0.00}],
@@ -2061,7 +2061,7 @@ var REPAIR_GROUPS_MONTHLY = {
     '202609': [{name:'Customer Retreads',spend:4257.28}, {name:'Med Truck All Position',spend:3772.68}, {name:'Tire Service',spend:1675.00}, {name:'Road Service/Mileage',spend:965.00}, {name:'Stock Retreads',spend:798.64}, {name:'Fuel Surcharge',spend:540.00}, {name:'Valve Stems',spend:221.00}, {name:'Tire Balance',spend:180.00}, {name:'Disposal Expense',spend:180.00}, {name:'Shop Supplies',spend:70.00}, {name:'Retread Repairs',spend:51.00}, {name:'Sales Taxes',spend:0.00}],
     '202610': [{name:'Med Truck All Position',spend:11026.12}, {name:'Customer Retreads',spend:4661.76}, {name:'Med Truck Steer',spend:3932.44}, {name:'Tire Service',spend:2921.00}, {name:'Stock Retreads',spend:1367.60}, {name:'Wheels/Rims',spend:1261.80}, {name:'Tire Balance',spend:720.00}, {name:'Valve Stems',spend:397.00}, {name:'Road Service/Mileage',spend:300.00}, {name:'Fuel Surcharge',spend:250.00}, {name:'Disposal Expense',spend:200.00}, {name:'Used Tires',spend:150.00}, {name:'Shop Supplies',spend:127.50}, {name:'Retread Repairs',spend:88.00}, {name:'Sales Taxes',spend:0.00}],
     '202611': [{name:'Med Truck All Position',spend:2795.91}, {name:'Tire Service',spend:1502.00}, {name:'Customer Retreads',spend:1319.68}, {name:'Road Service/Mileage',spend:695.00}, {name:'Stock Retreads',spend:574.48}, {name:'Used Tires',spend:450.00}, {name:'Fuel Surcharge',spend:425.00}, {name:'Valve Stems',spend:197.00}, {name:'Wheels/Rims',spend:105.35}, {name:'Tire Balance',spend:90.00}, {name:'Disposal Expense',spend:60.00}, {name:'Shop Supplies',spend:45.00}, {name:'Retread Repairs',spend:24.00}, {name:'Sales Taxes',spend:0.00}],
-    '202612': [{name:'Customer Retreads',spend:915.20}, {name:'Tire Service',spend:272.00}, {name:'Road Service/Mileage',spend:225.00}, {name:'Fuel Surcharge',spend:165.00}, {name:'Retread Repairs',spend:47.00}, {name:'Valve Stems',spend:26.00}, {name:'Shop Supplies',spend:10.00}, {name:'Sales Taxes',spend:0.00}],
+    '202612': [{name:'Customer Retreads',spend:915.20}, {name:'Tire Service',spend:287.00}, {name:'Road Service/Mileage',spend:225.00}, {name:'Fuel Surcharge',spend:165.00}, {name:'Retread Repairs',spend:47.00}, {name:'Valve Stems',spend:32.50}, {name:'Shop Supplies',spend:12.50}, {name:'Sales Taxes',spend:0.00}],
   },
   '1240': {
     '202501': [{name:'Cooling System Labor',spend:117.50}, {name:'Cooling System Parts',spend:65.64}, {name:'Oil Change/Pm Parts',spend:43.43}, {name:'Pm Labor',spend:27.00}, {name:'Shop Supplies',spend:9.99}, {name:'Sales Taxes',spend:7.14}, {name:'Tire Service',spend:0.00}],
@@ -2161,8 +2161,8 @@ function renderUnitSpend(idx) {
 // Each account: { overdue, due_soon, current, records:[{unit,acct,last_pm,next_pm,days,status}] }
 var PM_DATA = {
   'ALL': { overdue:2, due_soon:0, current:0, records:[
-    {unit:'2015 JEEP GRAND CHER', acct:'1240', last_pm:'2026-04-17', next_pm:'2026-07-17', days:-138, status:'overdue'},
-    {unit:'5602', acct:'1240', last_pm:'2026-04-07', next_pm:'2026-07-07', days:-148, status:'overdue'},
+    {unit:'2015 JEEP GRAND CHER', acct:'1240', last_pm:'2026-04-17', next_pm:'2026-07-17', days:-139, status:'overdue'},
+    {unit:'5602', acct:'1240', last_pm:'2026-04-07', next_pm:'2026-07-07', days:-149, status:'overdue'},
   ] },
   '7083643': { overdue:0, due_soon:0, current:0, records:[
   ] },
@@ -2173,13 +2173,13 @@ var PM_DATA = {
   '1239': { overdue:0, due_soon:0, current:0, records:[
   ] },
   '1240': { overdue:2, due_soon:0, current:0, records:[
-    {unit:'2015 JEEP GRAND CHER', acct:'1240', last_pm:'2026-04-17', next_pm:'2026-07-17', days:-138, status:'overdue'},
-    {unit:'5602', acct:'1240', last_pm:'2026-04-07', next_pm:'2026-07-07', days:-148, status:'overdue'},
+    {unit:'2015 JEEP GRAND CHER', acct:'1240', last_pm:'2026-04-17', next_pm:'2026-07-17', days:-139, status:'overdue'},
+    {unit:'5602', acct:'1240', last_pm:'2026-04-07', next_pm:'2026-07-07', days:-149, status:'overdue'},
   ] },
 };
 var DOT_DATA = {
   'ALL': { overdue:1, due_soon:0, current:0, records:[
-    {unit:'DUANE', acct:'1240', last_dot:'2025-07-23', next_dot:'2026-07-23', days:-132, status:'overdue'},
+    {unit:'DUANE', acct:'1240', last_dot:'2025-07-23', next_dot:'2026-07-23', days:-133, status:'overdue'},
   ] },
   '7083643': { overdue:0, due_soon:0, current:0, records:[
   ] },
@@ -2190,7 +2190,7 @@ var DOT_DATA = {
   '1239': { overdue:0, due_soon:0, current:0, records:[
   ] },
   '1240': { overdue:1, due_soon:0, current:0, records:[
-    {unit:'DUANE', acct:'1240', last_dot:'2025-07-23', next_dot:'2026-07-23', days:-132, status:'overdue'},
+    {unit:'DUANE', acct:'1240', last_dot:'2025-07-23', next_dot:'2026-07-23', days:-133, status:'overdue'},
   ] },
 };
 
@@ -2205,6 +2205,7 @@ function fmtDateShort(s) {
 // ── Invoice Data – from MaddenCo TMIHSH/TMIHSL via ODBC (Dec 2024 – Dec 2026) ──
 // Populated by query-drb-invoices-odbc.py + apply-portal-update.py
 var INVOICE_DATA = [
+  {inv:'200018216',date:'Dec 2, 2026',dt:'2026-12-02',acct:'1239',po:'575',store:'200',total:24.00,lines:[{c:'RPO',d:'***SUBMITTED FOR REPAIR ONLY***',q:1.00,p:0.00,f:0.00,t:0.00},{c:'V105',d:'VALVE STEM MED TRK',q:1.00,p:6.50,f:0.00,t:6.50},{c:'TL113',d:'MOUNT/DISMOUNT TIRE MED TRK',q:1.00,p:15.00,f:0.00,t:15.00},{c:'SS',d:'JOB SUPPLIES AND ENVIRONMENTAL WASTE DISPOSAL',q:1.00,p:2.50,f:0.00,t:2.50},{c:'SLTAX',d:'SALES TAX',q:1.00,p:0.00,f:0.00,t:0.00}]},
   {inv:'725035438',date:'Dec 1, 2026',dt:'2026-12-01',acct:'1237',po:'CASS',store:'725',total:3461.88,lines:[{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'388ETS',d:'11R22.5 BTL-SA (ECL) (ETS)',q:1.00,p:202.24,f:0.00,t:202.24},{c:'1R00LINER',d:'LINER REPAIR',q:1.00,p:0.00,f:0.00,t:0.00},{c:'388ETS',d:'11R22.5 BTL-SA (ECL) (ETS)',q:1.00,p:202.24,f:0.00,t:202.24},{c:'388ETS',d:'11R22.5 BTL-SA (ECL) (ETS)',q:1.00,p:202.24,f:0.00,t:202.24},{c:'1R0000SP8',d:'SP-8 NAIL REPAIR',q:1.00,p:7.00,f:0.00,t:7.00},{c:'388ETS',d:'11R22.5 BTL-SA (ECL) (ETS)',q:1.00,p:202.24,f:0.00,t:202.24},{c:'388ETSS',d:'11R22.5 BTL-SA (ECL) (ETS) WC',q:8.00,p:287.24,f:0.00,t:2297.92},{c:'TL113',d:'MOUNT/DISMOUNT TIRE MED TRK',q:12.00,p:15.00,f:0.00,t:180.00},{c:'V105',d:'VALVE STEM MED TRK',q:12.00,p:6.50,f:0.00,t:78.00},{c:'SLTAX',d:'SALES TAX',q:1.00,p:0.00,f:0.00,t:0.00}]},
   {inv:'200018202',date:'Dec 1, 2026',dt:'2026-12-01',acct:'1239',po:'201',store:'200',total:1660.20,lines:[{c:'C104',d:'REGULAR HOURS SERVICE CALL',q:3.00,p:75.00,f:0.00,t:225.00},{c:'C103S',d:'FUEL SURCHARGE (20 MILES PORT TO PORT)',q:1.00,p:45.00,f:0.00,t:45.00},{c:'C103',d:'PER MILE FEE OVER 20 MILES (PORT TO PORT)',q:60.00,p:2.00,f:0.00,t:120.00},{c:'388UDR',d:'11R22.5 ULTRA DRIVE (UDR)',q:1.00,p:228.80,f:0.00,t:228.80},{c:'388UDR',d:'11R22.5 ULTRA DRIVE (UDR)',q:1.00,p:228.80,f:0.00,t:228.80},{c:'1R000BEAD',d:'BEAD REPAIR',q:1.00,p:10.00,f:0.00,t:10.00},{c:'1R0000B24',d:'B-24 SECTION REPAIR',q:1.00,p:37.00,f:0.00,t:37.00},{c:'388UDR',d:'11R22.5 ULTRA DRIVE (UDR)',q:1.00,p:228.80,f:0.00,t:228.80},{c:'388UDR',d:'11R22.5 ULTRA DRIVE (UDR)',q:1.00,p:228.80,f:0.00,t:228.80},{c:'V105',d:'VALVE STEM MED TRK',q:4.00,p:6.50,f:0.00,t:26.00},{c:'TL114',d:'MOUNT/DISMOUNT VEHICLE MED TRK',q:8.00,p:26.50,f:0.00,t:212.00},{c:'TL113',d:'MOUNT/DISMOUNT TIRE MED TRK',q:4.00,p:15.00,f:0.00,t:60.00},{c:'SS',d:'JOB SUPPLIES AND ENVIRONMENTAL WASTE DISPOSAL',q:4.00,p:2.50,f:0.00,t:10.00},{c:'SLTAX',d:'SALES TAX',q:1.00,p:0.00,f:0.00,t:0.00}]},
   {inv:'200018201',date:'Dec 1, 2026',dt:'2026-12-01',acct:'1240',po:'603',store:'200',total:1245.29,lines:[{c:'388UDR',d:'11R22.5 ULTRA DRIVE (UDR)',q:1.00,p:228.80,f:0.00,t:228.80},{c:'388UDR',d:'11R22.5 ULTRA DRIVE (UDR)',q:1.00,p:228.80,f:0.00,t:228.80},{c:'388UDR',d:'11R22.5 ULTRA DRIVE (UDR)',q:1.00,p:228.80,f:0.00,t:228.80},{c:'1R0000B24',d:'B-24 SECTION REPAIR',q:1.00,p:37.00,f:0.00,t:37.00},{c:'388UDR',d:'11R22.5 ULTRA DRIVE (UDR)',q:1.00,p:228.80,f:0.00,t:228.80},{c:'V105',d:'VALVE STEM MED TRK',q:4.00,p:6.50,f:0.00,t:26.00},{c:'TL114',d:'MOUNT/DISMOUNT VEHICLE MED TRK',q:4.00,p:26.50,f:0.00,t:106.00},{c:'TL113',d:'MOUNT/DISMOUNT TIRE MED TRK',q:4.00,p:15.00,f:0.00,t:60.00},{c:'D103',d:'FEE TIRE DISPOSAL MED TRK',q:2.00,p:10.00,f:0.00,t:20.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'D222',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:10.00,f:0.00,t:10.00},{c:'SLTAX',d:'SALES TAX',q:1.00,p:61.09,f:0.00,t:61.09}]},
@@ -3804,7 +3805,7 @@ var MONTHS_BY_ACCT = {
     { label:'Sep 2026', short:'Sep 26', spend:25184.87 },
     { label:'Oct 2026', short:'Oct 26', spend:39866.77 },
     { label:'Nov 2026', short:'Nov 26', spend:17015.82 },
-    { label:'Dec 2026', short:'Dec 26', spend:6367.37 },
+    { label:'Dec 2026', short:'Dec 26', spend:6391.37 },
   ],
   '7083643': [
     { label:'Dec 2024', short:'Dec 24', spend:2417.54 },
@@ -3912,7 +3913,7 @@ var MONTHS_BY_ACCT = {
     { label:'Sep 2026', short:'Sep 26', spend:12710.60 },
     { label:'Oct 2026', short:'Oct 26', spend:27403.22 },
     { label:'Nov 2026', short:'Nov 26', spend:8283.42 },
-    { label:'Dec 2026', short:'Dec 26', spend:1660.20 },
+    { label:'Dec 2026', short:'Dec 26', spend:1684.20 },
   ],
   '1240': [
     { label:'Dec 2024', short:'Dec 24', spend:0.00 },
