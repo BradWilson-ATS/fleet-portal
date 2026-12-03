@@ -398,7 +398,7 @@ tr:hover td { background: rgba(255,255,255,0.04); }
       <div>
         <div class="acct-num" style="color:var(--red);">Account #2372</div>
         <div class="acct-name">Cedar Crest Dairy</div>
-        <div class="acct-detail">67 active units &middot; $124,887 over past 24 months</div>
+        <div class="acct-detail">67 active units &middot; $125,074 over past 24 months</div>
       </div>
       <div style="font-size:11px;font-weight:700;background:var(--red);color:white;padding:4px 12px;border-radius:20px;">DEFAULT</div>
     </div>
@@ -908,10 +908,10 @@ var CUSTOMER_CONFIG = {"customer_key": "CEDARCREST", "slug": "cedar-crest", "dis
 // ── Deleted vehicles – acct|unit keys, from deleted_vehicles.json via fetch_deleted() ──
 var DELETED_VEHICLES = [];
 
-// ── Account data (refreshed 2026-12-02 from MaddenCo ODBC) ──
+// ── Account data (refreshed 2026-12-03 from MaddenCo ODBC) ──
 // inv = all-time closed  |  rgInv = rolling 24-month window
 var ACCOUNTS = [
-  { num:'2372', label:'Cedar Crest Dairy', units:67, wo:0, po:0, inv:'180', spend:'$124,887', monthSpend:'$0', rgInv:944, pmO:0, pmD:0, pmC:4, dotO:23, dotD:0, dotC:4, alert:'Action needed: 23 vehicles overdue for DOT inspection.' }
+  { num:'2372', label:'Cedar Crest Dairy', units:67, wo:1, po:0, inv:'181', spend:'$125,074', monthSpend:'$0', rgInv:947, pmO:0, pmD:0, pmC:4, dotO:23, dotD:0, dotC:4, alert:'Action needed: 23 vehicles overdue for DOT inspection.' }
 ];
 var currentAcct = 0;
 
@@ -1180,7 +1180,7 @@ var UNIT_SPEND_DATA = [
   { unit:'245', make:'', model:'', acct:'2372', spend:23873.37, inv:39, last:'Jul 13, 2023' },
   { unit:'194', make:'', model:'', acct:'2372', spend:20972.26, inv:28, last:'Jul 13, 2023' },
   { unit:'1238', make:'WABASH', model:'TRAILER', acct:'2372', spend:20447.84, inv:43, last:'Feb 12, 2026' },
-  { unit:'1239', make:'WABASH', model:'TRAILER', acct:'2372', spend:19560.80, inv:46, last:'Nov 11, 2026' },
+  { unit:'1239', make:'WABASH', model:'TRAILER', acct:'2372', spend:19748.45, inv:47, last:'Dec 2, 2026' },
   { unit:'1240', make:'UTILITY', model:'TRAILER', acct:'2372', spend:15997.95, inv:38, last:'Nov 19, 2026' },
   { unit:'248', make:'', model:'', acct:'2372', spend:15947.88, inv:27, last:'May 26, 2023' },
   { unit:'1130', make:'TRAILER', model:'', acct:'2372', spend:15549.35, inv:35, last:'Jul 13, 2023' },
@@ -1266,6 +1266,7 @@ var UNIT_SPEND_MONTHLY = {
     '202609': [{unit:'1239',acct:'2372',spend:521.59,inv:1}],
     '202610': [{unit:'210',acct:'2372',spend:6599.22,inv:4},{unit:'263',acct:'2372',spend:845.66,inv:1},{unit:'1240',acct:'2372',spend:494.81,inv:1}],
     '202611': [{unit:'263',acct:'2372',spend:3698.82,inv:2},{unit:'1239',acct:'2372',spend:588.84,inv:1},{unit:'210',acct:'2372',spend:380.59,inv:1},{unit:'1240',acct:'2372',spend:187.65,inv:1}],
+    '202612': [{unit:'1239',acct:'2372',spend:187.65,inv:1}],
   },
 };
 
@@ -1351,28 +1352,28 @@ var FLEET_DATA = [
 // ── Repair Groups – product category spend Dec 2024 – Dec 2026 from MaddenCo ODBC ──
 var REPAIR_GROUPS = {
   '2372': [
-    { name:'Pm Labor',                                      color:'#6b7280', spend:26616.0,   inv:113,  pct:21.31  },
-    { name:'Stock Retreads',                                color:'#b01228', spend:9125.66,   inv:12,   pct:7.31   },
-    { name:'Tuneup Labor',                                  color:'#6b7280', spend:8383.5,    inv:40,   pct:6.71   },
-    { name:'Tuneup Parts',                                  color:'#6b7280', spend:8128.51,   inv:32,   pct:6.51   },
-    { name:'Shop Supplies',                                 color:'#9ca3af', spend:7662.9,    inv:165,  pct:6.14   },
+    { name:'Pm Labor',                                      color:'#6b7280', spend:26774.0,   inv:114,  pct:21.41  },
+    { name:'Stock Retreads',                                color:'#b01228', spend:9125.66,   inv:12,   pct:7.30   },
+    { name:'Tuneup Labor',                                  color:'#6b7280', spend:8383.5,    inv:40,   pct:6.70   },
+    { name:'Tuneup Parts',                                  color:'#6b7280', spend:8128.51,   inv:32,   pct:6.50   },
+    { name:'Shop Supplies',                                 color:'#9ca3af', spend:7690.87,   inv:166,  pct:6.15   },
     { name:'Road Service/Mileage',                          color:'#d97706', spend:7511.94,   inv:17,   pct:6.01   },
-    { name:'Electrical Labor',                              color:'#6b7280', spend:7159.0,    inv:47,   pct:5.73   },
+    { name:'Electrical Labor',                              color:'#6b7280', spend:7159.0,    inv:47,   pct:5.72   },
     { name:'Oil Change/Pm Parts',                           color:'#6b7280', spend:6698.64,   inv:38,   pct:5.36   },
     { name:'Brake Labor',                                   color:'#6b7280', spend:4761.0,    inv:21,   pct:3.81   },
     { name:'Brake Parts',                                   color:'#6b7280', spend:3937.12,   inv:20,   pct:3.15   },
-    { name:'Misc Mech Labor',                               color:'#6b7280', spend:3533.0,    inv:24,   pct:2.83   },
+    { name:'Misc Mech Labor',                               color:'#6b7280', spend:3533.0,    inv:24,   pct:2.82   },
     { name:'Hvac Parts',                                    color:'#6b7280', spend:3348.22,   inv:4,    pct:2.68   },
-    { name:'Sales Taxes',                                   color:'#6b7280', spend:3105.49,   inv:180,  pct:2.49   },
+    { name:'Sales Taxes',                                   color:'#6b7280', spend:3107.17,   inv:181,  pct:2.48   },
     { name:'Electrical Parts',                              color:'#6b7280', spend:2795.45,   inv:39,   pct:2.24   },
     { name:'Suspension Labor',                              color:'#6b7280', spend:2714.95,   inv:5,    pct:2.17   },
-    { name:'Fuel Surcharge',                                color:'#f59e0b', spend:2405.0,    inv:15,   pct:1.93   },
-    { name:'Steer/Suspension Parts',                        color:'#6b7280', spend:2280.7,    inv:5,    pct:1.83   },
-    { name:'Tire Service',                                  color:'#4D4D4D', spend:2205.0,    inv:13,   pct:1.77   },
+    { name:'Fuel Surcharge',                                color:'#f59e0b', spend:2405.0,    inv:15,   pct:1.92   },
+    { name:'Steer/Suspension Parts',                        color:'#6b7280', spend:2280.7,    inv:5,    pct:1.82   },
+    { name:'Tire Service',                                  color:'#4D4D4D', spend:2205.0,    inv:13,   pct:1.76   },
     { name:'Exhaust Labor',                                 color:'#6b7280', spend:2139.0,    inv:9,    pct:1.71   },
     { name:'Exhaust Parts',                                 color:'#6b7280', spend:1891.1,    inv:7,    pct:1.51   },
     { name:'Med Truck Steer',                               color:'#2d2d2d', spend:1601.24,   inv:2,    pct:1.28   },
-    { name:'Cooling System Parts',                          color:'#6b7280', spend:1418.32,   inv:35,   pct:1.14   },
+    { name:'Cooling System Parts',                          color:'#6b7280', spend:1418.32,   inv:35,   pct:1.13   },
     { name:'Hvac Labor',                                    color:'#6b7280', spend:1311.0,    inv:3,    pct:1.05   },
     { name:'Valve Stems',                                   color:'#64748b', spend:861.83,    inv:40,   pct:0.69   },
     { name:'Driveline Parts',                               color:'#6b7280', spend:835.78,    inv:8,    pct:0.67   },
@@ -1413,13 +1414,14 @@ var REPAIR_GROUPS_MONTHLY = {
     '202609': [{name:'Tuneup Labor',spend:345.00}, {name:'Tuneup Parts',spend:88.81}, {name:'Shop Supplies',spend:49.82}, {name:'Misc Parts/Access',spend:27.96}, {name:'Sales Taxes',spend:10.00}],
     '202610': [{name:'Hvac Parts',spend:2641.92}, {name:'Steer/Suspension Parts',spend:1158.31}, {name:'Tuneup Labor',spend:1035.00}, {name:'Hvac Labor',spend:966.00}, {name:'Pm Labor',spend:552.00}, {name:'Oil Change/Pm Parts',spend:327.00}, {name:'Sales Taxes',spend:300.76}, {name:'Shop Supplies',spend:240.24}, {name:'Stock Retreads',spend:219.14}, {name:'Tuneup Parts',spend:182.95}, {name:'Electrical Parts',spend:156.00}, {name:'Tire Service',spend:73.50}, {name:'Misc Parts/Access',spend:48.83}, {name:'Valve Stems',spend:21.04}, {name:'Disposal Expense',spend:12.00}, {name:'Cooling System Parts',spend:5.00}],
     '202611': [{name:'Tuneup Parts',spend:1651.94}, {name:'Tuneup Labor',spend:1104.00}, {name:'Pm Labor',spend:948.00}, {name:'Stock Retreads',spend:286.09}, {name:'Shop Supplies',spend:222.65}, {name:'Sales Taxes',spend:146.75}, {name:'Misc Mech Labor',spend:138.00}, {name:'Oil Change/Pm Parts',spend:122.00}, {name:'Valve Stems',spend:85.98}, {name:'Tire Service',spend:73.50}, {name:'Cooling System Parts',spend:60.00}, {name:'Disposal Expense',spend:12.00}, {name:'Misc Parts/Access',spend:4.99}],
+    '202612': [{name:'Pm Labor',spend:158.00}, {name:'Shop Supplies',spend:27.97}, {name:'Sales Taxes',spend:1.68}],
   },
 };
 
 // ── Model Year – vehicle counts from TMVEHC + spend via unit-invoice join ──
 var MODEL_YEAR_DATA = [
   { year:2000, count:3, inv:81, spend:52514.00 },   { year:2001, count:1, inv:9, spend:9012.00 },   { year:2002, count:1, inv:2, spend:420.00 },
-  { year:2004, count:1, inv:43, spend:20448.00 },   { year:2005, count:4, inv:220, spend:184962.00 },   { year:2006, count:3, inv:92, spend:64123.00 },
+  { year:2004, count:1, inv:43, spend:20448.00 },   { year:2005, count:4, inv:220, spend:184962.00 },   { year:2006, count:3, inv:93, spend:64311.00 },
   { year:2007, count:1, inv:38, spend:15998.00 },   { year:2008, count:1, inv:14, spend:7405.00 },   { year:2009, count:2, inv:11, spend:2865.00 },
   { year:2010, count:2, inv:9, spend:3136.00 },   { year:2012, count:2, inv:61, spend:43354.00 },   { year:2013, count:2, inv:20, spend:5298.00 },
   { year:2015, count:1, inv:5, spend:1663.00 },   { year:2018, count:1, inv:9, spend:5601.00 }
@@ -1491,41 +1493,41 @@ function renderUnitSpend(idx) {
 // Each account: { overdue, due_soon, current, records:[{unit,acct,last_pm,next_pm,days,status}] }
 var PM_DATA = {
   '2372': { overdue:0, due_soon:0, current:4, records:[
-    {unit:'1239', acct:'2372', last_pm:'2026-11-11', next_pm:'2027-02-11', days:71, status:'current'},
-    {unit:'1240', acct:'2372', last_pm:'2026-11-19', next_pm:'2027-02-19', days:79, status:'current'},
-    {unit:'210', acct:'2372', last_pm:'2026-11-11', next_pm:'2027-02-11', days:71, status:'current'},
-    {unit:'263', acct:'2372', last_pm:'2026-11-19', next_pm:'2027-02-19', days:79, status:'current'},
+    {unit:'1239', acct:'2372', last_pm:'2026-12-02', next_pm:'2027-03-02', days:89, status:'current'},
+    {unit:'1240', acct:'2372', last_pm:'2026-11-19', next_pm:'2027-02-19', days:78, status:'current'},
+    {unit:'210', acct:'2372', last_pm:'2026-11-11', next_pm:'2027-02-11', days:70, status:'current'},
+    {unit:'263', acct:'2372', last_pm:'2026-11-19', next_pm:'2027-02-19', days:78, status:'current'},
   ] },
 };
 var DOT_DATA = {
   '2372': { overdue:23, due_soon:0, current:4, records:[
-    {unit:'E414747', acct:'2372', last_dot:'2023-05-04', next_dot:'2024-05-04', days:-942, status:'overdue'},
-    {unit:'TRL# 1241', acct:'2372', last_dot:'2020-03-13', next_dot:'2021-03-13', days:-2090, status:'overdue'},
-    {unit:'1130', acct:'2372', last_dot:'2022-08-11', next_dot:'2023-08-11', days:-1209, status:'overdue'},
-    {unit:'1145', acct:'2372', last_dot:'2021-06-28', next_dot:'2022-06-28', days:-1618, status:'overdue'},
-    {unit:'1238', acct:'2372', last_dot:'2021-06-17', next_dot:'2022-06-17', days:-1629, status:'overdue'},
-    {unit:'1239', acct:'2372', last_dot:'2026-08-21', next_dot:'2027-08-21', days:262, status:'current'},
-    {unit:'1240', acct:'2372', last_dot:'2026-06-03', next_dot:'2027-06-03', days:183, status:'current'},
-    {unit:'1241', acct:'2372', last_dot:'2023-03-23', next_dot:'2024-03-23', days:-984, status:'overdue'},
-    {unit:'1253', acct:'2372', last_dot:'2022-04-20', next_dot:'2023-04-20', days:-1322, status:'overdue'},
-    {unit:'1254', acct:'2372', last_dot:'2022-04-15', next_dot:'2023-04-15', days:-1327, status:'overdue'},
-    {unit:'1258', acct:'2372', last_dot:'2022-06-30', next_dot:'2023-06-30', days:-1251, status:'overdue'},
-    {unit:'183', acct:'2372', last_dot:'2022-04-15', next_dot:'2023-04-15', days:-1327, status:'overdue'},
-    {unit:'187', acct:'2372', last_dot:'2023-03-30', next_dot:'2024-03-30', days:-977, status:'overdue'},
-    {unit:'192', acct:'2372', last_dot:'2023-03-02', next_dot:'2024-03-02', days:-1005, status:'overdue'},
-    {unit:'194', acct:'2372', last_dot:'2023-05-04', next_dot:'2024-05-04', days:-942, status:'overdue'},
-    {unit:'210', acct:'2372', last_dot:'2026-08-21', next_dot:'2027-08-21', days:262, status:'current'},
-    {unit:'211', acct:'2372', last_dot:'2021-06-18', next_dot:'2022-06-18', days:-1628, status:'overdue'},
-    {unit:'215', acct:'2372', last_dot:'2022-09-01', next_dot:'2023-09-01', days:-1188, status:'overdue'},
-    {unit:'224', acct:'2372', last_dot:'2023-01-12', next_dot:'2024-01-12', days:-1055, status:'overdue'},
-    {unit:'226', acct:'2372', last_dot:'2021-08-06', next_dot:'2022-08-06', days:-1579, status:'overdue'},
-    {unit:'235', acct:'2372', last_dot:'2021-09-07', next_dot:'2022-09-07', days:-1547, status:'overdue'},
-    {unit:'238', acct:'2372', last_dot:'2023-03-30', next_dot:'2024-03-30', days:-977, status:'overdue'},
-    {unit:'239', acct:'2372', last_dot:'2020-10-08', next_dot:'2021-10-08', days:-1881, status:'overdue'},
-    {unit:'248', acct:'2372', last_dot:'2023-05-04', next_dot:'2024-05-04', days:-942, status:'overdue'},
-    {unit:'249', acct:'2372', last_dot:'2023-06-08', next_dot:'2024-06-08', days:-907, status:'overdue'},
-    {unit:'263', acct:'2372', last_dot:'2026-06-04', next_dot:'2027-06-04', days:184, status:'current'},
-    {unit:'82702', acct:'2372', last_dot:'2023-03-02', next_dot:'2024-03-02', days:-1005, status:'overdue'},
+    {unit:'E414747', acct:'2372', last_dot:'2023-05-04', next_dot:'2024-05-04', days:-943, status:'overdue'},
+    {unit:'TRL# 1241', acct:'2372', last_dot:'2020-03-13', next_dot:'2021-03-13', days:-2091, status:'overdue'},
+    {unit:'1130', acct:'2372', last_dot:'2022-08-11', next_dot:'2023-08-11', days:-1210, status:'overdue'},
+    {unit:'1145', acct:'2372', last_dot:'2021-06-28', next_dot:'2022-06-28', days:-1619, status:'overdue'},
+    {unit:'1238', acct:'2372', last_dot:'2021-06-17', next_dot:'2022-06-17', days:-1630, status:'overdue'},
+    {unit:'1239', acct:'2372', last_dot:'2026-08-21', next_dot:'2027-08-21', days:261, status:'current'},
+    {unit:'1240', acct:'2372', last_dot:'2026-06-03', next_dot:'2027-06-03', days:182, status:'current'},
+    {unit:'1241', acct:'2372', last_dot:'2023-03-23', next_dot:'2024-03-23', days:-985, status:'overdue'},
+    {unit:'1253', acct:'2372', last_dot:'2022-04-20', next_dot:'2023-04-20', days:-1323, status:'overdue'},
+    {unit:'1254', acct:'2372', last_dot:'2022-04-15', next_dot:'2023-04-15', days:-1328, status:'overdue'},
+    {unit:'1258', acct:'2372', last_dot:'2022-06-30', next_dot:'2023-06-30', days:-1252, status:'overdue'},
+    {unit:'183', acct:'2372', last_dot:'2022-04-15', next_dot:'2023-04-15', days:-1328, status:'overdue'},
+    {unit:'187', acct:'2372', last_dot:'2023-03-30', next_dot:'2024-03-30', days:-978, status:'overdue'},
+    {unit:'192', acct:'2372', last_dot:'2023-03-02', next_dot:'2024-03-02', days:-1006, status:'overdue'},
+    {unit:'194', acct:'2372', last_dot:'2023-05-04', next_dot:'2024-05-04', days:-943, status:'overdue'},
+    {unit:'210', acct:'2372', last_dot:'2026-08-21', next_dot:'2027-08-21', days:261, status:'current'},
+    {unit:'211', acct:'2372', last_dot:'2021-06-18', next_dot:'2022-06-18', days:-1629, status:'overdue'},
+    {unit:'215', acct:'2372', last_dot:'2022-09-01', next_dot:'2023-09-01', days:-1189, status:'overdue'},
+    {unit:'224', acct:'2372', last_dot:'2023-01-12', next_dot:'2024-01-12', days:-1056, status:'overdue'},
+    {unit:'226', acct:'2372', last_dot:'2021-08-06', next_dot:'2022-08-06', days:-1580, status:'overdue'},
+    {unit:'235', acct:'2372', last_dot:'2021-09-07', next_dot:'2022-09-07', days:-1548, status:'overdue'},
+    {unit:'238', acct:'2372', last_dot:'2023-03-30', next_dot:'2024-03-30', days:-978, status:'overdue'},
+    {unit:'239', acct:'2372', last_dot:'2020-10-08', next_dot:'2021-10-08', days:-1882, status:'overdue'},
+    {unit:'248', acct:'2372', last_dot:'2023-05-04', next_dot:'2024-05-04', days:-943, status:'overdue'},
+    {unit:'249', acct:'2372', last_dot:'2023-06-08', next_dot:'2024-06-08', days:-908, status:'overdue'},
+    {unit:'263', acct:'2372', last_dot:'2026-06-04', next_dot:'2027-06-04', days:183, status:'current'},
+    {unit:'82702', acct:'2372', last_dot:'2023-03-02', next_dot:'2024-03-02', days:-1006, status:'overdue'},
   ] },
 };
 
@@ -1540,6 +1542,7 @@ function fmtDateShort(s) {
 // ── Invoice Data – from MaddenCo TMIHSH/TMIHSL via ODBC (Dec 2024 – Dec 2026) ──
 // Populated by query-portal-customer.py + apply-portal-generic.py
 var INVOICE_DATA = [
+  {inv:'517025331',date:'Dec 2, 2026',dt:'2026-12-02',acct:'2372',po:'1239',store:'517',total:187.65,lines:[{c:'BGREASE',d:'BULK GREASE',q:1.00,p:5.15,f:0.00,t:5.15},{c:'ML117',d:'PM LABOR MECHANICAL',q:1.00,p:158.00,f:0.00,t:158.00},{c:'SS',d:'JOB SUPPLIES AND ENVIRONMENTAL WASTE DISPOSAL',q:1.00,p:22.82,f:0.00,t:22.82},{c:'SLTAX',d:'SALES TAX',q:1.00,p:1.68,f:0.00,t:1.68}]},
   {inv:'517025212',date:'Nov 19, 2026',dt:'2026-11-19',acct:'2372',po:'1240',store:'517',total:187.65,lines:[{c:'BGREASE',d:'BULK GREASE',q:1.00,p:5.15,f:0.00,t:5.15},{c:'ML117',d:'PM LABOR MECHANICAL',q:1.00,p:158.00,f:0.00,t:158.00},{c:'SS',d:'JOB SUPPLIES AND ENVIRONMENTAL WASTE DISPOSAL',q:1.00,p:22.82,f:0.00,t:22.82},{c:'SLTAX',d:'SALES TAX',q:1.00,p:1.68,f:0.00,t:1.68}]},
   {inv:'517025211',date:'Nov 19, 2026',dt:'2026-11-19',acct:'2372',po:'263',store:'517',total:397.38,lines:[{c:'BGREASE',d:'BULK GREASE',q:1.00,p:5.15,f:0.00,t:5.15},{c:'AFREEZER',d:'EXT LIFE RED ANTIFREEZE GAL',q:1.00,p:11.00,f:0.00,t:11.00},{c:'TECH',d:'POWER STEERING FLUID - 1 QT',q:1.00,p:14.99,f:0.00,t:14.99},{c:'ML117',d:'PM LABOR MECHANICAL',q:2.00,p:158.00,f:0.00,t:316.00},{c:'SS',d:'JOB SUPPLIES AND ENVIRONMENTAL WASTE DISPOSAL',q:1.00,p:45.63,f:0.00,t:45.63},{c:'SLTAX',d:'SALES TAX',q:1.00,p:4.61,f:0.00,t:4.61}]},
   {inv:'517025126',date:'Nov 11, 2026',dt:'2026-11-11',acct:'2372',po:'1239',store:'517',total:588.84,lines:[{c:'BGREASE',d:'BULK GREASE',q:1.00,p:5.15,f:0.00,t:5.15},{c:'ML117',d:'PM LABOR MECHANICAL',q:1.00,p:158.00,f:0.00,t:158.00},{c:'354ETSS',d:'295/75R22.5 BTL-SA (ECL) (ETS) W',q:1.00,p:286.09,f:0.00,t:286.09},{c:'TL115',d:'TIRE CHANGE MED TRK (OUTSIDE/STEER)',q:1.00,p:73.50,f:0.00,t:73.50},{c:'TECH1',d:'TIRE INSTALL/REPAIR PRODUCT*',q:1.00,p:4.55,f:0.00,t:4.55},{c:'V105',d:'VALVE STEM MED TRK',q:1.00,p:6.50,f:0.00,t:6.50},{c:'D103',d:'FEE TIRE DISPOSAL MED TRK',q:1.00,p:12.00,f:0.00,t:12.00},{c:'SS',d:'JOB SUPPLIES AND ENVIRONMENTAL WASTE DISPOSAL',q:1.00,p:22.82,f:0.00,t:22.82},{c:'SLTAX',d:'SALES TAX',q:1.00,p:20.23,f:0.00,t:20.23}]},
@@ -1726,7 +1729,7 @@ var INVOICE_DATA = [
 // Populated by query-portal-customer.py + apply-portal-generic.py
 // Each entry: { order, date, acct, store, po, total }
 var WO_DATA = { open_wo: [
-
+  {order:'517025330',date:'12/2/2026',acct:'2372',store:'517',po:'210',total:548.52}
 ], wo_no_po: [
 
 ] };
@@ -1950,6 +1953,7 @@ function closeKpiDetail() {
 // ── Current Month Spend — December 2026, per unit, from MaddenCo ODBC ──
 // Grouped by TIHHNUMPO; non-unit PO values (driver names) excluded below
 var CURRENT_MONTH_SPEND = [
+  { unit:'1239',      acct:'2372', spend:187.65, inv:1 },
 ];
 
 // ── Current Month Spend ──
@@ -2547,7 +2551,7 @@ var MONTHS_BY_ACCT = {
     { label:'Sep 2026', short:'Sep 26', spend:521.59 },
     { label:'Oct 2026', short:'Oct 26', spend:7939.69 },
     { label:'Nov 2026', short:'Nov 26', spend:4855.90 },
-    { label:'Dec 2026', short:'Dec 26', spend:0.00 },
+    { label:'Dec 2026', short:'Dec 26', spend:187.65 },
   ],
 };
 function getMonths() { return MONTHS_BY_ACCT[ACCOUNTS[currentAcct].num] || MONTHS_BY_ACCT['ALL']; }
